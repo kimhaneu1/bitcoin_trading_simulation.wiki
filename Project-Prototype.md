@@ -159,9 +159,5 @@
 </li>
 </ul>
 <hr>
-<blockquote>
-<p>이 문서는 <code inline="">GitHub Wiki</code> 업로드를 위한 마크다운 형식으로 작성되었습니다.
-작성일: 2025-03-26</p>
-</blockquote></body></html><!--EndFragment-->
 </body>
 </html>
