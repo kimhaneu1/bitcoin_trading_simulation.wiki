@@ -8,10 +8,10 @@
 
 - **프런트엔드**: Next.js, TypeScript, Tailwind CSS
 - **백엔드**: Next.js API Routes
-- **데이터베이스**: PostgreSQL (Prisma ORM 활용)
-- **바트코인**: 업비트
-- **차트 라이브러리**: TradingView Lightweight Charts 또는 Recharts
-- **상태 관리**: React Context API 또는 Zustand
+- **데이터베이스**: PostgreSQL (직접 SQL 쿼리 사용, Prisma 제외)
+- **시세 데이터**: 업비트 api
+- 차트: Recharts 
+- 상태 관리: React Context API만 사용
 - **인증**: NextAuth.js
 
 ## 3. 주요 기능
