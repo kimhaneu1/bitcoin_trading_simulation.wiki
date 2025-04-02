@@ -1,8 +1,11 @@
 ## [Home](/kimhaneu1/bitcoin_trading_simulation/wiki/Home)
 
-- [Project Prototype](https://github.com/kimhaneu1/bitcoin_trading_simulation/wiki/Project-Prototype)
+- [Project Prototype](/kimhaneu1/bitcoin_trading_simulation/wiki/Project-Prototype)
 
-- [MockUp](https://github.com/kimhaneu1/bitcoin_trading_simulation/wiki/MockUp)
+- [MockUp](/kimhaneu1/bitcoin_trading_simulation/wiki/MockUp)
+
+- [UI](/kimhaneu1/bitcoin_trading_simulation/wiki/UI)
+
 
 ### Schedule 📆
 
