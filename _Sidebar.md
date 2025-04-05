@@ -12,3 +12,5 @@
 - [3월3주차](/kimhaneu1/bitcoin_trading_simulation/wiki/3월3주차)
 
 - [3월4주차](/kimhaneu1/bitcoin_trading_simulation/wiki/3월4주차)
+
+- [4월1주차](/kimhaneu1/bitcoin_trading_simulation/wiki/4월1주차)
