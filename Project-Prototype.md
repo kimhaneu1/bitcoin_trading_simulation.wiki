@@ -33,7 +33,7 @@
 <p><strong>스타일링</strong>: Tailwind CSS</p>
 </li>
 <li>
-<p><strong>데이터 API</strong>: Upbit Open API (REST + WebSocket)</p>
+<p><strong>데이터 API</strong>: Upbit Open API (REST + 자체 java서버)</p>
 </li>
 <li>
 <p><strong>상태 관리</strong>: React Context 또는 Zustand (추후 결정)</p>
