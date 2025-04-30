@@ -6,6 +6,8 @@
 
 - [UI](/kimhaneu1/bitcoin_trading_simulation/wiki/UI)
 
+- [250430 trouble shooting](/kimhaneu1/bitcoin_trading_simulation/wiki/250430ts)
+
 
 ### Schedule 📆
 
