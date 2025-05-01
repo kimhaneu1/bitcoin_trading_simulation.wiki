@@ -10,6 +10,10 @@
 
 https://github.com/user-attachments/assets/d419baaf-9e1a-42b1-a836-29337c5054e7
 
+> 잘된 케이스
+
+> 브라우저 시작 타이밍에 따라 업비트와 차트가 미세하게 다르게 그려지기도 함 csr의 한계 (수정예정)
+
 * * *
 
 크롬 테스트환경 구성
