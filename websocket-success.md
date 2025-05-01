@@ -12,6 +12,10 @@ https://github.com/user-attachments/assets/d419baaf-9e1a-42b1-a836-29337c5054e7
 
 > 잘된 케이스
 
+<img width="989" alt="image" src="https://github.com/user-attachments/assets/f633b05d-c996-4302-8e61-c3e5d6bba427" />
+
+> 시간 지나도 잘 그려짐 👻
+
 > 브라우저 시작 타이밍에 따라 업비트와 차트가 미세하게 다르게 그려지기도 함 (시작할때 봉이 1개 더 많다던가...) csr의 한계 (수정예정)
 
 * * *
