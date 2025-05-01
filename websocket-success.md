@@ -12,9 +12,9 @@ https://github.com/user-attachments/assets/d419baaf-9e1a-42b1-a836-29337c5054e7
 
 * * *
 
-테스트환경 구성
+크롬 테스트환경 구성
 
-[주소](chrome://flags/#unsafely-treat-insecure-origin-as-secure)
+- 주소: chrome://flags/#unsafely-treat-insecure-origin-as-secure
 
 <img width="585" alt="image" src="https://github.com/user-attachments/assets/0fcf4c38-36fb-449e-a069-2414e045562d" />
 
