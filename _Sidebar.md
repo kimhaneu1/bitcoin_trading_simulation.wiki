@@ -22,3 +22,5 @@
 - [5월1주차](/kimhaneu1/bitcoin_trading_simulation/wiki/5월1주차)
 
 - [5월2주차](/kimhaneu1/bitcoin_trading_simulation/wiki/5월2주차)
+
+- [6월1주차](/kimhaneu1/bitcoin_trading_simulation/wiki/6월1주차)
