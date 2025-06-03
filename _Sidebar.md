@@ -23,4 +23,4 @@
 
 - [5월2주차](/kimhaneu1/bitcoin_trading_simulation/wiki/5월2주차)
 
-- [6월1주차](/kimhaneu1/bitcoin_trading_simulation/wiki/6월1주차)
+- [백엔드-프론트엔드-통합시키기](/kimhaneu1/bitcoin_trading_simulation/wiki/백엔드-프론트엔드-통합시키기)
