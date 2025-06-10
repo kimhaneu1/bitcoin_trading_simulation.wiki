@@ -8,7 +8,7 @@
 
 - [250430 trouble shooting](/kimhaneu1/bitcoin_trading_simulation/wiki/250430ts)
 
-- [백엔드 개선사항](/kimhaneu1/bitcoin_trading_simulation/wiki/백엔드 개선사항)
+- [백엔드 개선사항](/kimhaneu1/bitcoin_trading_simulation/wiki/백엔드개선사항)
 
 
 ### Schedule 📆
